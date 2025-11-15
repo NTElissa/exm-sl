@@ -13,7 +13,7 @@ export default function Login({ onLogin }) {
     try {
       await api.post("/auth/login", { username, password });
       onLogin();
-      navigate("/"); // redirect to dashboard
+      navigate("/"); 
     
     } catch (err) {
       setMsg(err.response?.data?.message || "Login failed");
