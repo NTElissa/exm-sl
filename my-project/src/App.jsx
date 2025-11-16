@@ -22,9 +22,9 @@ export default function App() {
       <NavBar onLogout={onLogout} />
       <div className="p-4">
         <Routes>
-          <Route path="/login" element={<Login />} />
+          <Route path="/" element={<Login />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/" element={<SparePart />} />
+          <Route path="/sparePart" element={<SparePart />} />
           <Route path="/stockin" element={<StockIn />} />
           <Route path="/stockout" element={<StockOut />} />
           <Route path="/reports" element={<Reports />} />
